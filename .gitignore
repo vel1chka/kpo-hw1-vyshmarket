@@ -1,0 +1,18 @@
+# КПО-ДЗ-4
+
+# Compiled binary
+bin/
+*.exe
+
+# Test binary
+*.test
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
